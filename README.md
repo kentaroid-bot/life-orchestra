@@ -30,3 +30,7 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory public
 ```
 
 別の端末からマイクを使う場合は、HTTPSで配信された[公開版](https://life-orchestra.pages.dev/)を利用してください。
+
+## ライセンス
+
+[MIT License](LICENSE) © 2026 kentaroid-bot
